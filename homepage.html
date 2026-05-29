@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiktok Affiliate Shop — Homepage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght=600;700&family=DM+Sans:ital,wght=0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="homepage.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+
+      <a href="homepage.html" class="logo" aria-label="Tiktok Affiliate Shop home">
+        <div class="logo-icon">
+          <img src="ver2logo.png" alt="Tiktok Affiliate Shop Logo" class="logo-image-file" />
+        </div>
+        <span class="logo-text">Tiktok Affiliate Shop!</span>
+      </a>
+
+      <div class="search-wrapper">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2.2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search products…"
+          aria-label="Search products"
+          autocomplete="off"
+        />
+        <button id="searchClear" class="search-clear" aria-label="Clear search" style="display:none;">
+          ✕
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <div class="profile-menu-wrapper">
+          <button class="action-btn profile-btn" id="profileBtn" aria-label="User menu" title="My Account">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </button>
+          <div class="profile-dropdown" id="profileDropdown">
+            <div class="dropdown-header">
+              <strong>Hello, Shopper!</strong>
+              <span>user@example.com</span>
+            </div>
+            <hr class="dropdown-divider" />
+            <a href="#" class="dropdown-item" onclick="return false;">My Profile</a>
+            <hr class="dropdown-divider" />
+            <a href="login.html" class="dropdown-item dropdown-logout">Log out</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="slide active">
+        <img src="banner1.jpg" alt="Special Promo Banner 1">
+      </div>
+      <div class="slide">
+        <img src="banner2.jpg" alt="Special Promo Banner 2">
+      </div>
+      <div class="slide">
+        <img src="banner3.jpeg" alt="Special Promo Banner 3">
+      </div>
+    </div>
+
+    <div class="hero-inner">
+      <p class="hero-tag">Quality Products Arrived</p>
+      <h1 class="hero-title">Everything you need,<br/>Tiktok Shop Have!</h1>
+      <p class="hero-subtitle">Browse our latest products below — quality guaranteed.</p>
+    </div>
+    
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+  </section>
+
+  <main class="main-content">
+
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Available Products</h2>
+        <p class="section-count" id="productCount">Showing 12 products</p>
+      </div>
+    </div>
+
+    <div class="no-results" id="noResults" style="display:none;">
+      <div class="no-results-icon">🔍</div>
+      <h3>No products found</h3>
+      <p>Try a different search term.</p>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <div class="logo-icon logo-icon-sm">
+          <img src="ver2logo.png" alt="Tiktok Shop Logo" class="logo-image-file" />
+        </div>
+        <span>Tiktok Affiliate Shop!</span>
+      </div>
+      <p class="footer-copy">© 2025 Tiktok Affiliate Shop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="homepage.js"></script>
+</body>
+</html>
